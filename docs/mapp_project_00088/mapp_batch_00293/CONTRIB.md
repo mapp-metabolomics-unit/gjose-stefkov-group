@@ -4,7 +4,7 @@ For this we use https://github.com/mapp-metabolomics-unit/msfiles-selector
 Once you have cloned this repo you can run the following command to move the files (from the src dir)
 
 ```bash
-sg commons-users -c './copy_files.sh -i /mnt/bigdata/mapp/public/QE_HFX_unifr/converted -o /media/nvme8tb/msdata/mapp_project_00088/mapp_batch_00293 -p "*mapp_01_*.mzML"'
+sg commons-users -c './copy_files.sh -i /mnt/bigdata/mapp/public/QE_HFX_unifr/converted -o /media/nvme8tb/msdata/mapp_project_00088/mapp_batch_00293 -p "*20260804_CVOL_C18*.mzML"'
 ```
 
 ### Transfer the metadata to the msdata folder
