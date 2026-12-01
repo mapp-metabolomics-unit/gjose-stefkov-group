@@ -1,12 +1,11 @@
 _commit: v0.3.2
 _src_path: https://github.com/mapp-metabolomics-unit/mapp-repo-copier-template
-author: MAPP Metabolomics Unit
 common_filename_pattern: '*mapp_01_*.mzML'
 email: pierre-marie.allard@unifr.ch
 gap_filling: true
 git_repo_path: /home/allardpm/git_repos/mapp-metabolomics-unit
 github_username: mapp-metabolomics-unit
-gnps_job_id: ''
+gnps_job_id: 95055bd688574544a643be24b963ebd3
 ionization_mode: positive
 mapp_batch: mapp_batch_00293
 mapp_batch_description: Untargeted metabolomics Filip Todorov - pos
