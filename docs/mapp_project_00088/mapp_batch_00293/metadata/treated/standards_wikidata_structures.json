@@ -1,0 +1,124 @@
+{
+  "items": {
+    "Q164785": {
+      "reference_structure": {
+        "property": "P2017",
+        "smiles": "C1=CC=C(C=C1)/C=C/C(=O)O"
+      },
+      "revision": "2549527025"
+    },
+    "Q191700": {
+      "reference_structure": {
+        "property": "P233",
+        "smiles": "C1=CC=C(C=C1)C(=O)O"
+      },
+      "revision": "2567719908"
+    },
+    "Q229970": {
+      "reference_structure": {
+        "property": "P233",
+        "smiles": "C1=CC(=CC=C1C(=O)O)O"
+      },
+      "revision": "2563416155"
+    },
+    "Q3459685": {
+      "reference_structure": {
+        "property": "P2017",
+        "smiles": "C1[C@H](OC2=CC(=CC(=C2C1=O)O)O)C3=CC(=C(C=C3)O)O"
+      },
+      "revision": "2565028033"
+    },
+    "Q375837": {
+      "reference_structure": {
+        "property": "P233",
+        "smiles": "C1=C(C=C(C(=C1O)O)O)C(=O)O"
+      },
+      "revision": "2547761206"
+    },
+    "Q393336": {
+      "reference_structure": {
+        "property": "P233",
+        "smiles": "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O"
+      },
+      "revision": "2563900711"
+    },
+    "Q407857": {
+      "reference_structure": {
+        "property": "P2017",
+        "smiles": "C[C@H]1[C@@H]([C@H]([C@H]([C@@H](O1)OC[C@@H]2[C@H]([C@@H]([C@H]([C@@H](O2)OC3=C(OC4=CC(=CC(=C4C3=O)O)O)C5=CC(=C(C=C5)O)O)O)O)O)O)O)O"
+      },
+      "revision": "2564717966"
+    },
+    "Q409478": {
+      "reference_structure": {
+        "property": "P233",
+        "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O"
+      },
+      "revision": "2572457820"
+    },
+    "Q412191": {
+      "reference_structure": {
+        "property": "P2017",
+        "smiles": "OC1=C(C([C@H](O)[C@@H](C2=CC(O)=C(O)C=C2)O3)=O)C3=CC(O)=C1"
+      },
+      "revision": "2507898121"
+    },
+    "Q414116": {
+      "reference_structure": {
+        "property": "P2017",
+        "smiles": "O=C(O)/C=C/c1ccc(O)c(O)c1"
+      },
+      "revision": "2528818644"
+    },
+    "Q415011": {
+      "reference_structure": {
+        "property": "P233",
+        "smiles": "C1=CC(=C(C=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O)O"
+      },
+      "revision": "2520076452"
+    },
+    "Q416138": {
+      "reference_structure": {
+        "property": "P233",
+        "smiles": "COC1=C(C=CC(=C1)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O"
+      },
+      "revision": "2568164404"
+    },
+    "Q418374": {
+      "reference_structure": {
+        "property": "P2017",
+        "smiles": "C1[C@H](OC2=CC(=CC(=C2C1=O)O)O)C3=CC=C(C=C3)O"
+      },
+      "revision": "2564991270"
+    },
+    "Q421964": {
+      "reference_structure": {
+        "property": "P2017",
+        "smiles": "C1[C@H]([C@H]([C@@H](C[C@@]1(C(=O)O)O)OC(=O)/C=C/C2=CC(=C(C=C2)O)O)O)O"
+      },
+      "revision": "2563320388"
+    },
+    "Q424567": {
+      "reference_structure": {
+        "property": "P233",
+        "smiles": "C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O"
+      },
+      "revision": "2568551620"
+    },
+    "Q951449": {
+      "reference_structure": {
+        "property": "P233",
+        "smiles": "C1=C(C=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O"
+      },
+      "revision": "2564553655"
+    },
+    "Q99374": {
+      "reference_structure": {
+        "property": "P2017",
+        "smiles": "C1=CC(=CC=C1/C=C/C(=O)O)O"
+      },
+      "revision": "2563416342"
+    }
+  },
+  "schema": "wikidata-structures-v1"
+}

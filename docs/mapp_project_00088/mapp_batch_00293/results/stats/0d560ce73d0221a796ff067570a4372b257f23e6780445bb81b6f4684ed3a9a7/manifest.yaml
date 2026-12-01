@@ -1,0 +1,153 @@
+schema_version: 1.0.0
+status: complete
+kind: study
+created_at: 2026-12-01 14:40:30 UTC
+dataset_id: mapp_project_00088/mapp_batch_00293
+hashes:
+  dataset_hash: 1db535b7de7a454c02c1eb7bfc3b782dbf74aa37c100ddcf7974ae5da6484982
+  preprocess_hash: 00758e49bed8aff02cccb6aa2b1533d4452effc4153e8e56c7dac4df974259a3
+  run_hash: 0d560ce73d0221a796ff067570a4372b257f23e6780445bb81b6f4684ed3a9a7
+inputs:
+  metadata: 76589cc51cacdc87087986a97a23fa958d7648a38a9fa26515975bf584e20812
+  quantification: 4fb7abf887026e10f83220e17c646d8875a3b64972b351fd565dd0b634ebb566
+  annotations:
+    canopus: 722310d8145750f48c0b64a4339a752e6f0b6a6321e9d19d6dbdcc784c226e7a
+    structures: 7aae7dfc7c235f31f1253939991bc45377fa1e7b3daa16494285ebeb51e8b939
+    met_annot_enhancer: 3ff21a4f705fe0dbda7701de79844cd2a90194ede18cdf25b9a1942e887a9845
+    horizontal: 59f381ce378e1b66b2d56492ad82013600a0b90f4bc5baa652af5ba65d02fe70
+environment:
+  schema_version: 1.0.0
+  code_sha256:
+    src/biostats/analysis.R: ae998fa614b122e854333f017c5e2b2e8de4c120ac32fe390e9aaa20467356a7
+    src/biostats/annotations.R: d5f50520e477ed472d3fa241a61dcbe672539edc841c1bd01ce27dcca4bcf33a
+    src/biostats/config.R: baf82ed8232871ba9ab5de333fb3b7e0a5f0634351d6070ff11037017ea73dd9
+    src/biostats/dataset.R: edcd6405579a31a07431db8fc78593c8833ecdc9882d32934e02924d26370ce8
+    src/biostats/export.R: cf03552c2e3aeef05c905ec20e01d7edfdcb6e045fa2683705e89f43251a229e
+    src/biostats/linear_model.R: 973ae1c2ff110466428cd7d528a103e39d850818e10a391cf4e2d8d89dd667e5
+    src/biostats/preprocess.R: acaba53d1368a309908e3a5a6f36d872e6d8eb54ad1679b433962c05a875d5ff
+    src/biostats/runner.R: cfed73cc9417dc8562e20d8dc0719aa50001cdf17b38a3f08f52b406091e6a75
+    src/biostats/supervised.R: 212c207bd6b00a357699b3ce3c18796850a5126fb8bc48f09c3043aafc1d09f8
+    src/biostats/utils.R: 2f381bcd8613302ee79ca8f8d0f144ff4fcae6d99aa8704e6e471524a38ad189
+    src/biostats/variance.R: 37e53c83286f678d1638f75483a560434120aee5606157f3073849b300ab0890
+    src/mapp_stats.R: 4709b711a45b8ad38da01b9921c3acaa9426fddc93709beaa292a243a7aff588
+  renv_lock_sha256: c36b1dd72c17588f298d01dc6e29441bb3b41483bdca59c66a671602ca8df3bb
+  packages:
+    ropls: 1.44.0
+    yaml: 2.3.12
+    digest: 0.6.39
+    ggplot2: 4.0.3
+    jsonlite: 2.0.0
+  r_version: 4.6.1
+  git_commit: ef7e438d37f8763f1277ecbc3c8e7c069896cb78
+validation:
+  valid: yes
+  dimensions:
+    samples: 55
+    features: 15947
+  role_counts:
+    sample: 22
+    qc: 9
+    blank: 8
+  group_counts:
+    Achillea: 1
+    Digitalis: 1
+    Eryngium amethystinum: 2
+    Euphrasia: 2
+    Galium verum: 1
+    Gentiana lutea: 3
+    Helichrysum plicatum: 1
+    Helichrysum zivojini: 2
+    Malva sylvestris: 1
+    Plantago lanceolata: 1
+    Plantago major: 1
+    Satureja montana: 2
+    Sideritis raeseri: 3
+    Teucrium chamaedrys: 1
+  zero_fraction: 0.6068773
+  missing_fraction: 0.0
+  issues: []
+effective_dataset:
+  id: mapp_project_00088/mapp_batch_00293
+  batch_dir: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00293
+  metadata: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00293/metadata/treated/mapp_batch_00293_metadata.tsv
+  metadata_columns:
+    sample_id: original_sample_id
+  quantification: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00293/results/mzmine/mapp_batch_00293_iimn_gnps_quant.csv
+  feature_id_column: row ID
+  intensity_measure: area
+  annotations:
+    canopus: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00293/results/sirius/canopus_structure_summary.tsv
+    structures: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00293/results/sirius/structure_identifications.tsv
+    met_annot_enhancer: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00293/results/met_annot_enhancer/mapp_batch_00293/mapp_batch_00293_spectral_match_results_repond_flat.tsv
+    horizontal: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00293/results/tmp/mapp_batch_00293_met_annot_unified_horizontal.tsv
+effective_recipe:
+  kind: study
+  seed: 1
+  display_group: ATTRIBUTE_col_scientific_name
+  preprocessing:
+    blank_filter:
+      enabled: yes
+      minimum_sample_to_blank_ratio: 5
+      minimum_blank_prevalence: 0.5
+    qc_rsd_filter:
+      enabled: yes
+      threshold_percent: 30
+      minimum_qc_fraction: 0.8
+    missing_values:
+      method: half_minimum
+    normalization:
+      method: pqn
+    transformation:
+      method: log2
+    scaling:
+      method: pareto
+  analyses:
+    pca:
+      enabled: yes
+      components: 5
+      include_qc: no
+      include_blanks: no
+    pcoa:
+      enabled: yes
+      stage: normalized
+      distance: bray
+      components: 5
+      include_qc: no
+      include_blanks: no
+  roles:
+    column: sample_type
+    levels:
+      sample: sample
+      qc: QC
+      blank: blank
+  design:
+    group: ATTRIBUTE_col_scientific_name
+description: Filip Todorov plant extracts, biological samples only
+outputs:
+  objects/analyses.rds: 28d4f3640718af36ed3f7779f6a0c91873aaf7e183933ab9e259542cf1458210
+  objects/dataset.rds: 5360d967593c23efc4611b672142d8af24ab2945e793dd8c6cfc3913204b36f8
+  objects/processed.rds: a85b41b03c0283118c48ac002655f3ff6329b2788b3a30b243e2457c03ad06d1
+  plots/pca.pdf: 11c70c4b18f03118c2ffc77affac60b8948ae1b680b6bff4f2e5d8950d296ccc
+  plots/pca.png: c1dda4a66a12675519dc157f61ccf14e378b79c89ef91efa549a399886f0c2dc
+  plots/pcoa.pdf: 60737dd13539813a5d72443a9645127f5666f605da62ef9d39a6e923c36e90fc
+  plots/pcoa.png: fb16a8f7ae803a369f25a787269f958cae1588b573800a1423660ad52bc9c5ba
+  tables/annotation_candidates.tsv: f5d3405fd274f228ded86347883f179693660cce0bff5edfb0b0579e1ddd6883
+  tables/annotation_horizontal.tsv: ab84643ad0e6e1419573430215dc504d9f21d64b4efba0b2b7bc09d0c6e32278
+  tables/blank_filter.tsv: ac63dbb6cb1231a7053369f3deb4112e69f6bd9f3f30a832a439a51692a91a91
+  tables/feature_detection.tsv: 5dd63aa57002716faa24ea6f2490d369a1269e3df6de251b5aa9e753086f3852
+  tables/matrix_blank_filtered.tsv: 9dc85095c2fab6f2f00e3e3667675fc41c9b8bbbcf41733ae183117ebe0da5e8
+  tables/matrix_imputed.tsv: ed4c2326331d7979b4049c028af25db42f584ffcf676250f13cf1b69bb9272a0
+  tables/matrix_normalized.tsv: ed4c2326331d7979b4049c028af25db42f584ffcf676250f13cf1b69bb9272a0
+  tables/matrix_raw.tsv: ec5512f4cef91d70f6e34dd68ea2e92c8ed1f28b39f1b36a16f2143da62bf60d
+  tables/matrix_scaled.tsv: dd514959c4f3ab0fb3b9a4bddada147191ca3ff25b9478e0f02375e5d30c85d1
+  tables/matrix_transformed.tsv: e68ca9a3b80aeb4813059d4160e97e828814dfec65373a78f4f4c9b6d58f4be6
+  tables/pca_loadings.tsv: 58d700ca17ce98287bbfcf625c5eeb7224ec425fce8759d53b7816d0615f05f3
+  tables/pca_scores.tsv: a8a22c6221e9c70c43a15bc46a4d72676c7576c7eeca3909e9745733c1b463c6
+  tables/pca_variance.tsv: ae37d65182aca4b8ea96eb34b634f4771b10204d0db2b47f55812ba1398e4d81
+  tables/pcoa_scores.tsv: d8c36a1473a3970e09f838cca5ed3a2cf63501994ab3e8c4df4fb90174cb6992
+  tables/pcoa_variance.tsv: cf24aee8035cbff88c6563b6bfd83ea6a4567c71ff65f7c248fa594814081558
+  tables/qc_drift.tsv: 5679e93fabe22192dc20ac929fdc9db45daa15d28c157d069d98a0c5540457b4
+  tables/qc_rsd.tsv: 9a993f7369e1c758f548c102c65061eaa0f0eb211d878a0d4aa0ce01afcb3990
+  tables/sample_metadata.tsv: 02a821c1f4d433d944ef88faba6c54f970531247e052dfe6ae571aaea770162e
+  tables/variable_metadata_input.tsv: ddaf90ba691614bd3fd94a9ae9ca239820418f8e486fe4259d30d91b9530eec4
+  tables/variable_metadata.tsv: 0b522759d182f15bdcc1b09c31ec9f61bdf67c252d856b11024ba3b43ff0c7f4

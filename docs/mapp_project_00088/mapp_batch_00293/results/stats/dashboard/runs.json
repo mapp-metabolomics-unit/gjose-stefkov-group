@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "hash": "3fbe613bb8946c68ebf615931c08ed380056d0a0affe88b3bbf5007cf4bc594c",
+      "kind": "study",
+      "study_hash": "3fbe613bb8946c68ebf615931c08ed380056d0a0affe88b3bbf5007cf4bc594c",
+      "hashes": {
+        "dataset_hash": "1db535b7de7a454c02c1eb7bfc3b782dbf74aa37c100ddcf7974ae5da6484982",
+        "preprocess_hash": "00758e49bed8aff02cccb6aa2b1533d4452effc4153e8e56c7dac4df974259a3",
+        "run_hash": "3fbe613bb8946c68ebf615931c08ed380056d0a0affe88b3bbf5007cf4bc594c"
+      },
+      "dataset_id": "mapp_project_00088/mapp_batch_00293",
+      "created_at": "2026-12-01 14:41:06 UTC",
+      "description": "Filip Todorov plant extracts and QC injections, analytical diagnostic",
+      "recipe_sha256": "52e092ada9102af69feb4707b82610a6b2decb596dd42040db7b14930101beb3",
+      "schema_version": "1.0.0",
+      "outputs": {
+        "objects/analyses.rds": "a7473722e889e25ec97640c8dbeafd295cb23f018a3a7ea2d47c5a917637787a",
+        "objects/dataset.rds": "5360d967593c23efc4611b672142d8af24ab2945e793dd8c6cfc3913204b36f8",
+        "objects/processed.rds": "e40e04ac15157266814dc4f74e9c92116a2486f469d3c91cc21c7d82d65140c2",
+        "plots/pca.pdf": "794fb2c346d1b2f7d31f8b9d8b9da1fa82e45354a823398e8b48013e75e2e28d",
+        "plots/pca.png": "367dc8a44bba54f3aaa2b21d86766e00dff48f6519ae029c1432adead240ec44",
+        "plots/pcoa.pdf": "5da1b1604c10522a85316faf621241e71d4e25e50210fde79803997c851e31ed",
+        "plots/pcoa.png": "8e42cbf838651c069f4ffc367dbc2baf8d4ba621318f45bafe1a0039cf1f389b",
+        "tables/annotation_candidates.tsv": "f5d3405fd274f228ded86347883f179693660cce0bff5edfb0b0579e1ddd6883",
+        "tables/annotation_horizontal.tsv": "ab84643ad0e6e1419573430215dc504d9f21d64b4efba0b2b7bc09d0c6e32278",
+        "tables/blank_filter.tsv": "ac63dbb6cb1231a7053369f3deb4112e69f6bd9f3f30a832a439a51692a91a91",
+        "tables/feature_detection.tsv": "5dd63aa57002716faa24ea6f2490d369a1269e3df6de251b5aa9e753086f3852",
+        "tables/matrix_blank_filtered.tsv": "9dc85095c2fab6f2f00e3e3667675fc41c9b8bbbcf41733ae183117ebe0da5e8",
+        "tables/matrix_imputed.tsv": "ed4c2326331d7979b4049c028af25db42f584ffcf676250f13cf1b69bb9272a0",
+        "tables/matrix_normalized.tsv": "ed4c2326331d7979b4049c028af25db42f584ffcf676250f13cf1b69bb9272a0",
+        "tables/matrix_raw.tsv": "ec5512f4cef91d70f6e34dd68ea2e92c8ed1f28b39f1b36a16f2143da62bf60d",
+        "tables/matrix_scaled.tsv": "dd514959c4f3ab0fb3b9a4bddada147191ca3ff25b9478e0f02375e5d30c85d1",
+        "tables/matrix_transformed.tsv": "e68ca9a3b80aeb4813059d4160e97e828814dfec65373a78f4f4c9b6d58f4be6",
+        "tables/pca_loadings.tsv": "aa5180b9c4f045c288714cf5b606ba8614beecdbf0385d55f5279c6ca7d8d44a",
+        "tables/pca_scores.tsv": "6be41917bd0f3c0b70a0b6951be24c3b93b8f22e65ac620d6ae9222155532180",
+        "tables/pca_variance.tsv": "8767e09866bf4c1949fc5d08f5f8c9f1f71dd25dee54d737354d54e84e3d04aa",
+        "tables/pcoa_scores.tsv": "c7a6e519a2c51ee1c46dbb3df2d938770624791a2b09cdb38256e405e1a66485",
+        "tables/pcoa_variance.tsv": "d77db92ee4723a872ae5af71dec9df9dc332743e45aad3f618b347e56d1a3bd0",
+        "tables/qc_drift.tsv": "5679e93fabe22192dc20ac929fdc9db45daa15d28c157d069d98a0c5540457b4",
+        "tables/qc_rsd.tsv": "9a993f7369e1c758f548c102c65061eaa0f0eb211d878a0d4aa0ce01afcb3990",
+        "tables/sample_metadata.tsv": "02a821c1f4d433d944ef88faba6c54f970531247e052dfe6ae571aaea770162e",
+        "tables/variable_metadata_input.tsv": "ddaf90ba691614bd3fd94a9ae9ca239820418f8e486fe4259d30d91b9530eec4",
+        "tables/variable_metadata.tsv": "0b522759d182f15bdcc1b09c31ec9f61bdf67c252d856b11024ba3b43ff0c7f4"
+      },
+      "design_group": "sample_type",
+      "intensity_measure": "area",
+      "transformation": "log2",
+      "preprocessing_filters": {
+        "blank_filter": {
+          "enabled": true,
+          "minimum_sample_to_blank_ratio": 5,
+          "minimum_blank_prevalence": 0.5
+        },
+        "qc_rsd_filter": {
+          "enabled": true,
+          "threshold_percent": 30,
+          "minimum_qc_fraction": 0.8
+        },
+        "missing_values": {
+          "method": "half_minimum"
+        },
+        "normalization": {
+          "method": "pqn"
+        }
+      },
+      "changes_vs_previous_dataset_run": "recipe.analyses.pca.include_qc; recipe.analyses.pcoa.include_qc; recipe.design.group; recipe.display_group"
+    },
+    {
+      "hash": "0d560ce73d0221a796ff067570a4372b257f23e6780445bb81b6f4684ed3a9a7",
+      "kind": "study",
+      "study_hash": "0d560ce73d0221a796ff067570a4372b257f23e6780445bb81b6f4684ed3a9a7",
+      "hashes": {
+        "dataset_hash": "1db535b7de7a454c02c1eb7bfc3b782dbf74aa37c100ddcf7974ae5da6484982",
+        "preprocess_hash": "00758e49bed8aff02cccb6aa2b1533d4452effc4153e8e56c7dac4df974259a3",
+        "run_hash": "0d560ce73d0221a796ff067570a4372b257f23e6780445bb81b6f4684ed3a9a7"
+      },
+      "dataset_id": "mapp_project_00088/mapp_batch_00293",
+      "created_at": "2026-12-01 14:40:30 UTC",
+      "description": "Filip Todorov plant extracts, biological samples only",
+      "recipe_sha256": "5b89c58f649fd0abcf86207dba0363f35e61dd396417c287b149a39bd9356f06",
+      "schema_version": "1.0.0",
+      "outputs": {
+        "objects/analyses.rds": "28d4f3640718af36ed3f7779f6a0c91873aaf7e183933ab9e259542cf1458210",
+        "objects/dataset.rds": "5360d967593c23efc4611b672142d8af24ab2945e793dd8c6cfc3913204b36f8",
+        "objects/processed.rds": "a85b41b03c0283118c48ac002655f3ff6329b2788b3a30b243e2457c03ad06d1",
+        "plots/pca.pdf": "11c70c4b18f03118c2ffc77affac60b8948ae1b680b6bff4f2e5d8950d296ccc",
+        "plots/pca.png": "c1dda4a66a12675519dc157f61ccf14e378b79c89ef91efa549a399886f0c2dc",
+        "plots/pcoa.pdf": "60737dd13539813a5d72443a9645127f5666f605da62ef9d39a6e923c36e90fc",
+        "plots/pcoa.png": "fb16a8f7ae803a369f25a787269f958cae1588b573800a1423660ad52bc9c5ba",
+        "tables/annotation_candidates.tsv": "f5d3405fd274f228ded86347883f179693660cce0bff5edfb0b0579e1ddd6883",
+        "tables/annotation_horizontal.tsv": "ab84643ad0e6e1419573430215dc504d9f21d64b4efba0b2b7bc09d0c6e32278",
+        "tables/blank_filter.tsv": "ac63dbb6cb1231a7053369f3deb4112e69f6bd9f3f30a832a439a51692a91a91",
+        "tables/feature_detection.tsv": "5dd63aa57002716faa24ea6f2490d369a1269e3df6de251b5aa9e753086f3852",
+        "tables/matrix_blank_filtered.tsv": "9dc85095c2fab6f2f00e3e3667675fc41c9b8bbbcf41733ae183117ebe0da5e8",
+        "tables/matrix_imputed.tsv": "ed4c2326331d7979b4049c028af25db42f584ffcf676250f13cf1b69bb9272a0",
+        "tables/matrix_normalized.tsv": "ed4c2326331d7979b4049c028af25db42f584ffcf676250f13cf1b69bb9272a0",
+        "tables/matrix_raw.tsv": "ec5512f4cef91d70f6e34dd68ea2e92c8ed1f28b39f1b36a16f2143da62bf60d",
+        "tables/matrix_scaled.tsv": "dd514959c4f3ab0fb3b9a4bddada147191ca3ff25b9478e0f02375e5d30c85d1",
+        "tables/matrix_transformed.tsv": "e68ca9a3b80aeb4813059d4160e97e828814dfec65373a78f4f4c9b6d58f4be6",
+        "tables/pca_loadings.tsv": "58d700ca17ce98287bbfcf625c5eeb7224ec425fce8759d53b7816d0615f05f3",
+        "tables/pca_scores.tsv": "a8a22c6221e9c70c43a15bc46a4d72676c7576c7eeca3909e9745733c1b463c6",
+        "tables/pca_variance.tsv": "ae37d65182aca4b8ea96eb34b634f4771b10204d0db2b47f55812ba1398e4d81",
+        "tables/pcoa_scores.tsv": "d8c36a1473a3970e09f838cca5ed3a2cf63501994ab3e8c4df4fb90174cb6992",
+        "tables/pcoa_variance.tsv": "cf24aee8035cbff88c6563b6bfd83ea6a4567c71ff65f7c248fa594814081558",
+        "tables/qc_drift.tsv": "5679e93fabe22192dc20ac929fdc9db45daa15d28c157d069d98a0c5540457b4",
+        "tables/qc_rsd.tsv": "9a993f7369e1c758f548c102c65061eaa0f0eb211d878a0d4aa0ce01afcb3990",
+        "tables/sample_metadata.tsv": "02a821c1f4d433d944ef88faba6c54f970531247e052dfe6ae571aaea770162e",
+        "tables/variable_metadata_input.tsv": "ddaf90ba691614bd3fd94a9ae9ca239820418f8e486fe4259d30d91b9530eec4",
+        "tables/variable_metadata.tsv": "0b522759d182f15bdcc1b09c31ec9f61bdf67c252d856b11024ba3b43ff0c7f4"
+      },
+      "design_group": "ATTRIBUTE_col_scientific_name",
+      "intensity_measure": "area",
+      "transformation": "log2",
+      "preprocessing_filters": {
+        "blank_filter": {
+          "enabled": true,
+          "minimum_sample_to_blank_ratio": 5,
+          "minimum_blank_prevalence": 0.5
+        },
+        "qc_rsd_filter": {
+          "enabled": true,
+          "threshold_percent": 30,
+          "minimum_qc_fraction": 0.8
+        },
+        "missing_values": {
+          "method": "half_minimum"
+        },
+        "normalization": {
+          "method": "pqn"
+        }
+      },
+      "changes_vs_previous_dataset_run": "First published run for dataset"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "batch": "../..",
+  "paths": {
+    "metadata": "metadata/treated/mapp_batch_00293_metadata.tsv",
+    "quant": "results/mzmine/mapp_batch_00293_iimn_gnps_quant.csv",
+    "audit": "metadata/treated/standards_wikidata_audit.tsv"
+  },
+  "sha256": {
+    "metadata": "76589cc51cacdc87087986a97a23fa958d7648a38a9fa26515975bf584e20812",
+    "quant": "4fb7abf887026e10f83220e17c646d8875a3b64972b351fd565dd0b634ebb566",
+    "audit": "51bb6afb27d90c66c36eee6ab4cec717e5d01024352c5d3e48e4853f07e7d09d"
+  },
+  "sample_id_column": "original_sample_id"
+}

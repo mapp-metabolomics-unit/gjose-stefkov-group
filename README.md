@@ -8,6 +8,7 @@ MAPP metabolomics project repository
 ## Current batch
 
 - **[mapp_batch_00293](docs/mapp_project_00088/mapp_batch_00293/)**: Untargeted metabolomics Filip Todorov - pos
+- [Compound trends on GitHub Pages](https://mapp-metabolomics-unit.github.io/gjose-stefkov-group/mapp_project_00088/mapp_batch_00293/results/stats/compound-trends/) · Relative levels and raw peak areas by sample, plant part and taxon. [Local dashboard files](docs/mapp_project_00088/mapp_batch_00293/results/stats/compound-trends/)
 
 ## Batch folders
 
