@@ -1,0 +1,742 @@
+{
+  "context": "Eudicots",
+  "governing_code": "ICN",
+  "includes_approximate_matches": true,
+  "includes_deprecated_taxa": false,
+  "includes_suppressed_names": false,
+  "matched_names": [
+    "digitalis",
+    "achillea",
+    "sideritis raeseri",
+    "galium verum",
+    "teucrium chamaedrys",
+    "helichrysum zivojini",
+    "euphrasia",
+    "satureja montana",
+    "gentiana lutea",
+    "malva sylvestris",
+    "eryngium amethystinum",
+    "plantago lanceolata",
+    "helichrysum plicatum",
+    "plantago major"
+  ],
+  "results": [
+    {
+      "matches": [
+        {
+          "is_approximate_match": false,
+          "is_synonym": false,
+          "matched_name": "Digitalis",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "digitalis",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Digitalis",
+            "ott_id": 75208,
+            "rank": "genus",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Callianassa",
+              "Isoplexis"
+            ],
+            "tax_sources": [
+              "ncbi:4163",
+              "gbif:3172032",
+              "irmng:1280306"
+            ],
+            "unique_name": "Digitalis (genus in kingdom Archaeplastida)"
+          }
+        }
+      ],
+      "name": "digitalis"
+    },
+    {
+      "matches": [
+        {
+          "is_approximate_match": false,
+          "is_synonym": false,
+          "matched_name": "Achillea",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "achillea",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Achillea",
+            "ott_id": 828101,
+            "rank": "genus",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Achillios",
+              "Alitubus",
+              "Arthrolepis",
+              "Conforata",
+              "Leucocyclus",
+              "Millefolium",
+              "Ptarmica"
+            ],
+            "tax_sources": [
+              "ncbi:13328",
+              "gbif:3119995",
+              "irmng:1312038",
+              "irmng:1333635",
+              "irmng:1030628",
+              "irmng:1344766",
+              "irmng:1089303"
+            ],
+            "unique_name": "Achillea"
+          }
+        }
+      ],
+      "name": "achillea"
+    },
+    {
+      "matches": [
+        {
+          "is_approximate_match": false,
+          "is_synonym": false,
+          "matched_name": "Sideritis raeseri",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "sideritis raeseri",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Sideritis raeseri",
+            "ott_id": 298392,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Navicularia syriaca raeseri"
+            ],
+            "tax_sources": [
+              "ncbi:194203",
+              "gbif:7307453"
+            ],
+            "unique_name": "Sideritis raeseri"
+          }
+        }
+      ],
+      "name": "sideritis raeseri"
+    },
+    {
+      "matches": [
+        {
+          "is_approximate_match": false,
+          "is_synonym": false,
+          "matched_name": "Galium verum",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "galium verum",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Galium verum",
+            "ott_id": 541023,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Asterophyllum galium",
+              "Galium luteum brachycarpum",
+              "Galium luteum trachyphyllum",
+              "Galium verum depressum",
+              "Galium verum euverum",
+              "Galium verum typicum",
+              "Rubia vera"
+            ],
+            "tax_sources": [
+              "ncbi:462873",
+              "gbif:9063248",
+              "irmng:11212347"
+            ],
+            "unique_name": "Galium verum"
+          }
+        }
+      ],
+      "name": "galium verum"
+    },
+    {
+      "matches": [
+        {
+          "is_approximate_match": false,
+          "is_synonym": false,
+          "matched_name": "Teucrium chamaedrys",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "teucrium chamaedrys",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Teucrium chamaedrys",
+            "ott_id": 103721,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Teucrium chamaedrys germanicum",
+              "Teucrium veronicifolium"
+            ],
+            "tax_sources": [
+              "ncbi:53176",
+              "gbif:6411747"
+            ],
+            "unique_name": "Teucrium chamaedrys"
+          }
+        }
+      ],
+      "name": "teucrium chamaedrys"
+    },
+    {
+      "matches": [
+        {
+          "is_approximate_match": true,
+          "is_synonym": false,
+          "matched_name": "Helichrysum zivojinii",
+          "nomenclature_code": "ICN",
+          "score": 0.9523809552192688,
+          "search_string": "helichrysum zivojini",
+          "taxon": {
+            "flags": [
+              "sibling_higher"
+            ],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Helichrysum zivojinii",
+            "ott_id": 7601477,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [],
+            "tax_sources": [
+              "gbif:4243672"
+            ],
+            "unique_name": "Helichrysum zivojinii"
+          }
+        }
+      ],
+      "name": "helichrysum zivojini"
+    },
+    {
+      "matches": [
+        {
+          "is_approximate_match": false,
+          "is_synonym": false,
+          "matched_name": "Euphrasia",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "euphrasia",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Euphrasia",
+            "ott_id": 83793,
+            "rank": "genus",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Anagosperma",
+              "Siphonidium"
+            ],
+            "tax_sources": [
+              "study713:85",
+              "ncbi:46053",
+              "worms:426017",
+              "gbif:3171955",
+              "irmng:1263022"
+            ],
+            "unique_name": "Euphrasia"
+          }
+        }
+      ],
+      "name": "euphrasia"
+    },
+    {
+      "matches": [
+        {
+          "is_approximate_match": false,
+          "is_synonym": false,
+          "matched_name": "Satureja montana",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "satureja montana",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Satureja montana",
+            "ott_id": 382237,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Clinopodium montanum",
+              "Micromeria montana",
+              "Satureja confinis",
+              "Saturiastrum montanum",
+              "Thymus montanus"
+            ],
+            "tax_sources": [
+              "ncbi:49988",
+              "gbif:2926884",
+              "irmng:10213832"
+            ],
+            "unique_name": "Satureja montana"
+          }
+        }
+      ],
+      "name": "satureja montana"
+    },
+    {
+      "matches": [
+        {
+          "is_approximate_match": false,
+          "is_synonym": false,
+          "matched_name": "Gentiana lutea",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "gentiana lutea",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Gentiana lutea",
+            "ott_id": 346679,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Gentiana flavido-flammea",
+              "Gentiana incurva",
+              "Gentiana lutea lutea",
+              "Gentiana lutea puncticulata",
+              "Gentiana peduncularis",
+              "Gentiana primulifolia",
+              "Gentiana rupicola",
+              "Gentiana vaginalis",
+              "Gentianella incurva",
+              "Gentianella primuliflora",
+              "Gentianella vaginalis",
+              "Selatium incurvum"
+            ],
+            "tax_sources": [
+              "ncbi:38851",
+              "gbif:3841915",
+              "gbif:3170040",
+              "irmng:10921368"
+            ],
+            "unique_name": "Gentiana lutea"
+          }
+        }
+      ],
+      "name": "gentiana lutea"
+    },
+    {
+      "matches": [
+        {
+          "is_approximate_match": false,
+          "is_synonym": false,
+          "matched_name": "Malva sylvestris",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "malva sylvestris",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Malva sylvestris",
+            "ott_id": 121966,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Malva acutiloba",
+              "Malva albiflora",
+              "Malva ambigua",
+              "Malva ciliata",
+              "Malva elata",
+              "Malva equina",
+              "Malva erecta",
+              "Malva glabra",
+              "Malva grossheimii",
+              "Malva gymnocarpa",
+              "Malva hirsuta",
+              "Malva longelobata",
+              "Malva longepedunculata",
+              "Malva lucida",
+              "Malva major",
+              "Malva mauritiana",
+              "Malva obtusa",
+              "Malva plebeja",
+              "Malva polymorpha",
+              "Malva racemosa",
+              "Malva recta",
+              "Malva rotundifolia",
+              "Malva ruderalis",
+              "Malva sylvestris ambigua",
+              "Malva sylvestris erecta",
+              "Malva sylvestris hirsuta",
+              "Malva sylvestris incanescens",
+              "Malva sylvestris latiloba",
+              "Malva sylvestris polymorpha",
+              "Malva sylvestris tomentella",
+              "Malva sylvestris vivianiana",
+              "Malva tomentella",
+              "Malva veneta",
+              "Malva vulgaris"
+            ],
+            "tax_sources": [
+              "ncbi:145754",
+              "gbif:3152374",
+              "irmng:10889849"
+            ],
+            "unique_name": "Malva sylvestris"
+          }
+        }
+      ],
+      "name": "malva sylvestris"
+    },
+    {
+      "matches": [
+        {
+          "is_approximate_match": false,
+          "is_synonym": false,
+          "matched_name": "Eryngium amethystinum",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "eryngium amethystinum",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Eryngium amethystinum",
+            "ott_id": 817483,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Eryngium amethystinum tenuifolium",
+              "Eryngium australe",
+              "Eryngium caeruleum",
+              "Eryngium dilatatum",
+              "Eryngium multifidum",
+              "Eryngium orientale"
+            ],
+            "tax_sources": [
+              "ncbi:393506",
+              "gbif:3034402",
+              "irmng:10195279"
+            ],
+            "unique_name": "Eryngium amethystinum"
+          }
+        },
+        {
+          "is_approximate_match": false,
+          "is_synonym": true,
+          "matched_name": "Eryngium amethystinum",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "eryngium amethystinum",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Eryngium dilatatum",
+            "ott_id": 823160,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Eryngium amethystinum",
+              "Eryngium amethystinum dilatatum",
+              "Eryngium bourgati",
+              "Eryngium purpuratum"
+            ],
+            "tax_sources": [
+              "ncbi:488462",
+              "gbif:7562337"
+            ],
+            "unique_name": "Eryngium dilatatum"
+          }
+        },
+        {
+          "is_approximate_match": false,
+          "is_synonym": true,
+          "matched_name": "Eryngium amethystinum",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "eryngium amethystinum",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Eryngium campestre",
+            "ott_id": 1068084,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Eryngium amethystinum",
+              "Eryngium billardieri",
+              "Eryngium campestre algeriense",
+              "Eryngium campestre duriberum",
+              "Eryngium campestre latifolium",
+              "Eryngium campestre littorale",
+              "Eryngium campestre megacephalum",
+              "Eryngium campestre parvifolium",
+              "Eryngium campestre tenuibracteatum",
+              "Eryngium campestre virens",
+              "Eryngium dichotomum ramosissimum",
+              "Eryngium duriberum",
+              "Eryngium latifolium",
+              "Eryngium officinale",
+              "Eryngium trifidum",
+              "Eryngium virens",
+              "Eryngium viride",
+              "Eryngium vulgare"
+            ],
+            "tax_sources": [
+              "ncbi:82086",
+              "gbif:3034426",
+              "irmng:10695241"
+            ],
+            "unique_name": "Eryngium campestre"
+          }
+        },
+        {
+          "is_approximate_match": false,
+          "is_synonym": true,
+          "matched_name": "Eryngium amethystinum",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "eryngium amethystinum",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Eryngium bourgatii",
+            "ott_id": 367101,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Eryngium amethysteum",
+              "Eryngium amethystinum",
+              "Eryngium bourgatii pyranaicum"
+            ],
+            "tax_sources": [
+              "ncbi:46374",
+              "gbif:7318448"
+            ],
+            "unique_name": "Eryngium bourgatii"
+          }
+        }
+      ],
+      "name": "eryngium amethystinum"
+    },
+    {
+      "matches": [
+        {
+          "is_approximate_match": false,
+          "is_synonym": false,
+          "matched_name": "Plantago lanceolata",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "plantago lanceolata",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Plantago lanceolata",
+            "ott_id": 376074,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Plantago altissima",
+              "Plantago lanceolata angustifolia",
+              "Plantago lanceolata capitellata",
+              "Plantago lanceolata maritima",
+              "Plantago lanceolata montana"
+            ],
+            "tax_sources": [
+              "ncbi:39414",
+              "worms:993830",
+              "gbif:8208358",
+              "irmng:10591871"
+            ],
+            "unique_name": "Plantago lanceolata"
+          }
+        }
+      ],
+      "name": "plantago lanceolata"
+    },
+    {
+      "matches": [
+        {
+          "is_approximate_match": false,
+          "is_synonym": false,
+          "matched_name": "Helichrysum plicatum",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "helichrysum plicatum",
+          "taxon": {
+            "flags": [
+              "sibling_higher"
+            ],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Helichrysum plicatum",
+            "ott_id": 574616,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Helichrysum plicatum plicatum"
+            ],
+            "tax_sources": [
+              "ncbi:261797",
+              "gbif:3131911"
+            ],
+            "unique_name": "Helichrysum plicatum"
+          }
+        }
+      ],
+      "name": "helichrysum plicatum"
+    },
+    {
+      "matches": [
+        {
+          "is_approximate_match": false,
+          "is_synonym": false,
+          "matched_name": "Plantago major",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "plantago major",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Plantago major",
+            "ott_id": 122965,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Plantago adriatica",
+              "Plantago altissima",
+              "Plantago angustata",
+              "Plantago asiatica",
+              "Plantago borysthenica",
+              "Plantago bracteata",
+              "Plantago crenata",
+              "Plantago dentata",
+              "Plantago dregeana",
+              "Plantago exaltata",
+              "Plantago filiformis",
+              "Plantago gigas",
+              "Plantago gouani",
+              "Plantago halophila",
+              "Plantago humifusa",
+              "Plantago jehohlensis",
+              "Plantago latifolia",
+              "Plantago limosa",
+              "Plantago longiscapa",
+              "Plantago lutulenta",
+              "Plantago macro-nipponica",
+              "Plantago major borysthenica",
+              "Plantago major dumanii",
+              "Plantago major gigas",
+              "Plantago major jehohlensis",
+              "Plantago major kimurae",
+              "Plantago major leptostachya",
+              "Plantago major lutulenta",
+              "Plantago major major",
+              "Plantago major nana",
+              "Plantago major nervata",
+              "Plantago major pachyphylla",
+              "Plantago major pachystachys",
+              "Plantago major paludosa",
+              "Plantago major pilgeri",
+              "Plantago major rigidifolia",
+              "Plantago major rocae",
+              "Plantago major sawadai",
+              "Plantago major scopulorum",
+              "Plantago major sinuata",
+              "Plantago maxima",
+              "Plantago minima",
+              "Plantago minor",
+              "Plantago nana",
+              "Plantago officinarum",
+              "Plantago pauciflora",
+              "Plantago polystachia",
+              "Plantago quinquenervis",
+              "Plantago rocae",
+              "Plantago sawadai",
+              "Plantago sinuata",
+              "Plantago stylosa",
+              "Plantago subsinuata",
+              "Plantago tabernaemontani",
+              "Plantago villifera"
+            ],
+            "tax_sources": [
+              "ncbi:29818",
+              "gbif:3189767",
+              "irmng:10591873"
+            ],
+            "unique_name": "Plantago major"
+          }
+        },
+        {
+          "is_approximate_match": false,
+          "is_synonym": true,
+          "matched_name": "Plantago major",
+          "nomenclature_code": "ICN",
+          "score": 1.0,
+          "search_string": "plantago major",
+          "taxon": {
+            "flags": [],
+            "is_suppressed": false,
+            "is_suppressed_from_synth": false,
+            "name": "Plantago rugelii",
+            "ott_id": 989042,
+            "rank": "species",
+            "source": "ott3.7draft3",
+            "synonyms": [
+              "Plantago camtschatica",
+              "Plantago kamtschatika",
+              "Plantago major",
+              "Plantago regelii"
+            ],
+            "tax_sources": [
+              "ncbi:101993",
+              "gbif:3189781",
+              "irmng:10661616",
+              "irmng:10590471"
+            ],
+            "unique_name": "Plantago rugelii"
+          }
+        }
+      ],
+      "name": "plantago major"
+    }
+  ],
+  "taxonomy": {
+    "author": "open tree of life project",
+    "name": "ott",
+    "source": "ott3.7draft3",
+    "version": "3.7",
+    "weburl": "https://tree.opentreeoflife.org/about/taxonomy-version/ott3.7"
+  },
+  "unambiguous_names": [
+    "digitalis",
+    "achillea",
+    "sideritis raeseri",
+    "galium verum",
+    "teucrium chamaedrys",
+    "helichrysum zivojini",
+    "euphrasia",
+    "satureja montana",
+    "gentiana lutea",
+    "malva sylvestris",
+    "eryngium amethystinum",
+    "plantago lanceolata",
+    "helichrysum plicatum",
+    "plantago major"
+  ],
+  "unmatched_names": []
+}
