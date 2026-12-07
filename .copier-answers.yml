@@ -5,10 +5,10 @@ email: pierre-marie.allard@unifr.ch
 gap_filling: true
 git_repo_path: /home/allardpm/git_repos/mapp-metabolomics-unit
 github_username: mapp-metabolomics-unit
-gnps_job_id: 95055bd688574544a643be24b963ebd3
+gnps_job_id: ''
 ionization_mode: positive
-mapp_batch: mapp_batch_00293
-mapp_batch_description: Untargeted metabolomics Filip Todorov - pos
+mapp_batch: mapp_batch_00299
+mapp_batch_description: Filip full pilot pos
 mapp_project: mapp_project_00088
 noise_factor: 5.0
 repository_name: gjose-stefkov-group
@@ -21,6 +21,6 @@ recorded_author: "MAPP Metabolomics Unit"
 recorder_email: "pierre-marie.allard@unifr.ch"
 recorded_github_username: "mapp-metabolomics-unit"
 recorded_mapp_project: "mapp_project_00088"
-recorded_mapp_batch: "mapp_batch_00293"
+recorded_mapp_batch: "mapp_batch_00299"
 
 
