@@ -1,11 +1,5 @@
 ### Move .mzML file to local directory
-For this we use https://github.com/mapp-metabolomics-unit/msfiles-selector
-
-Once you have cloned this repo you can run the following command to move the files (from the src dir)
-
-```bash
-sg commons-users -c './copy_files.sh -i /mnt/bigdata/mapp/public/QE_HFX_unifr/converted -o /media/nvme8tb/msdata/mapp_project_00088/mapp_batch_00299 -p "*mapp_01_*.mzML"'
-```
+The positive files of this batch were selected by file date in `/mnt/bigdata/mapp/public/QE_HF_unifr/converted`, and no single filename pattern matches them. [NOTES.md](NOTES.md) gives the inventory, metadata and copy commands. The 114 files named in the metadata table are in `/media/nvme8tb/msdata/mapp_project_00088/mapp_batch_00299`.
 
 ### Transfer the metadata to the msdata folder
 
