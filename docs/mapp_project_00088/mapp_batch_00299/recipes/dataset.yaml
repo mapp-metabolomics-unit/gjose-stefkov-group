@@ -1,0 +1,12 @@
+id: mapp_project_00088/mapp_batch_00299
+batch_dir: ..
+metadata: metadata/treated/mapp_batch_00299_metadata.tsv
+metadata_columns: {sample_id: original_sample_id}
+quantification: results/mzmine/mapp_batch_00299_iimn_gnps_quant.csv
+feature_id_column: row ID
+intensity_measure: area
+annotations:
+  canopus: results/sirius/canopus_structure_summary.tsv
+  structures: results/sirius/structure_identifications.tsv
+  met_annot_enhancer: results/met_annot_enhancer/mapp_batch_00299/mapp_batch_00299_spectral_match_results_repond_flat.tsv
+  horizontal: results/tmp/mapp_batch_00299_met_annot_unified_horizontal.tsv

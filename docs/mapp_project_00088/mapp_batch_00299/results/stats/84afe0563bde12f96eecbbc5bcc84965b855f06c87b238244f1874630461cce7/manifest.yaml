@@ -1,0 +1,141 @@
+schema_version: 1.0.0
+status: complete
+kind: study
+created_at: 2026-12-08 16:10:07 UTC
+dataset_id: mapp_project_00088/mapp_batch_00299
+hashes:
+  dataset_hash: b93f87fb9a03b607b32bddc381a26a96fbbad6d31584e2085a1415bef15a9103
+  preprocess_hash: cea9a9c9bb540939295dcd3632d0cd94a3abf0c1af66328dd25860d62e4fe9b7
+  run_hash: 84afe0563bde12f96eecbbc5bcc84965b855f06c87b238244f1874630461cce7
+inputs:
+  metadata: 72a169d274689d41f62e85f6195d6cfe4999027a4b44a8e0cdc2840c9a834959
+  quantification: c4d91d1987bb25993012b746ad388f314b08002400ade8a77115d1a7842371bc
+  annotations:
+    canopus: dbe503f9d4b1e9e9d45fa32a001071f2374def3d08f29abdcfac49dfacaf0264
+    structures: c575475e1bdd2c8c3bdb4d0d3e07627653e78e46adb6739580e412eb79bf0108
+    met_annot_enhancer: 517c48461f13ccb168da5a6b6784867fc24e5c41af9be3757bd78d1dd485c608
+    horizontal: 4d983053c31a199a8253fdde14aea8b7061e1ea90a4deac9110acfbcdabbdbc4
+environment:
+  schema_version: 1.0.0
+  code_sha256:
+    src/biostats/analysis.R: ae998fa614b122e854333f017c5e2b2e8de4c120ac32fe390e9aaa20467356a7
+    src/biostats/annotations.R: d5f50520e477ed472d3fa241a61dcbe672539edc841c1bd01ce27dcca4bcf33a
+    src/biostats/config.R: baf82ed8232871ba9ab5de333fb3b7e0a5f0634351d6070ff11037017ea73dd9
+    src/biostats/dataset.R: edcd6405579a31a07431db8fc78593c8833ecdc9882d32934e02924d26370ce8
+    src/biostats/export.R: cf03552c2e3aeef05c905ec20e01d7edfdcb6e045fa2683705e89f43251a229e
+    src/biostats/linear_model.R: 973ae1c2ff110466428cd7d528a103e39d850818e10a391cf4e2d8d89dd667e5
+    src/biostats/preprocess.R: acaba53d1368a309908e3a5a6f36d872e6d8eb54ad1679b433962c05a875d5ff
+    src/biostats/runner.R: cfed73cc9417dc8562e20d8dc0719aa50001cdf17b38a3f08f52b406091e6a75
+    src/biostats/supervised.R: 212c207bd6b00a357699b3ce3c18796850a5126fb8bc48f09c3043aafc1d09f8
+    src/biostats/utils.R: 2f381bcd8613302ee79ca8f8d0f144ff4fcae6d99aa8704e6e471524a38ad189
+    src/biostats/variance.R: 37e53c83286f678d1638f75483a560434120aee5606157f3073849b300ab0890
+    src/mapp_stats.R: 4709b711a45b8ad38da01b9921c3acaa9426fddc93709beaa292a243a7aff588
+  renv_lock_sha256: c36b1dd72c17588f298d01dc6e29441bb3b41483bdca59c66a671602ca8df3bb
+  packages:
+    ropls: 1.44.0
+    yaml: 2.3.12
+    digest: 0.6.39
+    ggplot2: 4.0.3
+    jsonlite: 2.0.0
+  r_version: 4.6.1
+  git_commit: d12ea3977434e2adfc99ee99a04d5c5df6d7574e
+validation:
+  valid: yes
+  dimensions:
+    samples: 114
+    features: 17538
+  role_counts:
+    sample: 28
+    qc: 12
+    blank: 26
+  group_counts:
+    sample: 28
+  zero_fraction: 0.721467
+  missing_fraction: 0.0
+  issues: []
+effective_dataset:
+  id: mapp_project_00088/mapp_batch_00299
+  batch_dir: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00299
+  metadata: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00299/metadata/treated/mapp_batch_00299_metadata.tsv
+  metadata_columns:
+    sample_id: original_sample_id
+  quantification: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00299/results/mzmine/mapp_batch_00299_iimn_gnps_quant.csv
+  feature_id_column: row ID
+  intensity_measure: area
+  annotations:
+    canopus: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00299/results/sirius/canopus_structure_summary.tsv
+    structures: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00299/results/sirius/structure_identifications.tsv
+    met_annot_enhancer: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00299/results/met_annot_enhancer/mapp_batch_00299/mapp_batch_00299_spectral_match_results_repond_flat.tsv
+    horizontal: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00299/results/tmp/mapp_batch_00299_met_annot_unified_horizontal.tsv
+effective_recipe:
+  kind: study
+  seed: 1
+  display_group: sample_type
+  preprocessing:
+    blank_filter:
+      enabled: yes
+      minimum_sample_to_blank_ratio: 5
+      minimum_blank_prevalence: 0.5
+    qc_rsd_filter:
+      enabled: yes
+      threshold_percent: 30
+      minimum_qc_fraction: 0.8
+    missing_values:
+      method: half_minimum
+    normalization:
+      method: pqn
+    transformation:
+      method: log2
+    scaling:
+      method: pareto
+  analyses:
+    pca:
+      enabled: yes
+      components: 5
+      include_qc: yes
+      include_blanks: no
+    pcoa:
+      enabled: yes
+      stage: normalized
+      distance: bray
+      components: 5
+      include_qc: yes
+      include_blanks: no
+  roles:
+    column: sample_type
+    levels:
+      sample: sample
+      qc: QC
+      blank: blank
+  design:
+    group: sample_type
+description: Filip Todorov plant extracts, full pilot, with QC injections, analytical
+  diagnostic
+outputs:
+  objects/analyses.rds: 9ab754253a6b9559fe65142056112d566f1158beea7c1d69abb4e2f08abfb357
+  objects/dataset.rds: 714e8ddbc54a1e4eca3ec8910848c1332aec707cf1486d232f3caad6a5cdcc6a
+  objects/processed.rds: 21ae4188d43dea66b7c615017b74ab6cb4d70c587d447ba970ff2a1430089da5
+  plots/pca.pdf: bc812942f1e789250044893dc49c74b4f99bf4e87e5a6c491ab991f84e66731d
+  plots/pca.png: 8500f34c71c72fd2545f2d65da905422469cc55661d31367017bc3a8b83edce8
+  plots/pcoa.pdf: 475687956aca98372f7b14ec8691b742ff3f85c6370638b8ab5e8e3edca02703
+  plots/pcoa.png: 4625c378003176a19d84dc9f80a37ee6724d9d4dbfc02bd14690f2c1aadb663f
+  tables/annotation_candidates.tsv: 191973664ead0702930468d7d969c26e987e600b76cf4d8110a07958238ee8b2
+  tables/annotation_horizontal.tsv: aef35d65be072912c0ab9294d3de550ea535fe9f7d54af0f13f34b5e715526e3
+  tables/blank_filter.tsv: ba879cbfe3c065cbba9c91a8e1af3239fdae1817d50b46ebb15e3704417b2ee0
+  tables/feature_detection.tsv: 8f2b144749b7df0aa879ad34edcaa454b5563261843e45e65ba36161c8e3ad53
+  tables/matrix_blank_filtered.tsv: 25812f800966fcc8e75733c7b8f92020bb5d7b0f3cba09c2f183e3064c7bcb20
+  tables/matrix_imputed.tsv: a6fd9a8139618657cef4d5432ba8f81a84a2a66cb959a19ed7bcf933c75fe80f
+  tables/matrix_normalized.tsv: a6fd9a8139618657cef4d5432ba8f81a84a2a66cb959a19ed7bcf933c75fe80f
+  tables/matrix_raw.tsv: 1ac25b7dc14a7c9c2a2121617e619b02f4dc1c61b64467afc4e24e4a14076234
+  tables/matrix_scaled.tsv: bf3930a43a9c7080efcc97173163dcef7f95669fca1918eef96e69cf910f7f9b
+  tables/matrix_transformed.tsv: 104d7b9962f0e9c99b75c39c6e9b06587e8af0210b572a459dc7c48f54b71a4d
+  tables/pca_loadings.tsv: cc2305b27a7f9e705502d9215b4568c7745f820f3150174bee5f936dd2fa558f
+  tables/pca_scores.tsv: 9651a09fdd7eae7bca711075df1e2be53088e000de684c11263f6f3a482bf431
+  tables/pca_variance.tsv: 4f6187f803ca4628904293c3559a468158390b29ca7f39f83284dc5c7125c1af
+  tables/pcoa_scores.tsv: 89a7404726ad28fea2459e44def18cafcbeb54b9f1f7603c74c9e89b9c3981f0
+  tables/pcoa_variance.tsv: a3a3fcc23a537bdba7237b295fca08a4faa397cc4c4714c47c60b2120b9c029f
+  tables/qc_drift.tsv: d5e55c95dabe437fc07e50d85037ee9fddcedd6df920d3754b08c8101ce2623f
+  tables/qc_rsd.tsv: 6944214512c56b4c2c4a200fa94641359d17541a75aac4caa510dfe732607061
+  tables/sample_metadata.tsv: ec490e84c8653464f6af68773b38ab861930f6e7776098d94db7d864eada0a40
+  tables/variable_metadata_input.tsv: 2ae7823a23385654298598c2f32a1b8510a75f396291d0eef167dc17a868f20d
+  tables/variable_metadata.tsv: dd4877b39c57acea9f56397c13abca356e60b2a5e928cf745269aba13dbdfa18

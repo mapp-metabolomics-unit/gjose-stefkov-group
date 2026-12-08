@@ -81,3 +81,73 @@ The [annotation settings](results/met_annot_enhancer/default.yaml) repeat those 
 SIRIUS 6.3.3 ran the positive-mode command of [CONTRIB.md](CONTRIB.md) from 20:24 to 00:10, without a core limit. It skipped 1,002 multiply charged features, and 25 features reached the per-compound time limit in the formula step. The summary tables, moved one directory up as CONTRIB.md describes, hold a molecular formula for 16,489 features, a structure candidate for 15,286 and compound class predictions for 15,286. `structure_identifications.tsv` is written without quoting and seven compound names in it start with a double quote, so it has to be read with quote handling off. `denovo_structure_identifications.tsv` and `spectral_matches.tsv` contain a header only, because the command runs neither de novo structure generation nor spectral library search. The 15 GB project file `mapp_batch_00299.sirius` is ignored by git. The [run log](results/sirius/sirius_run_mapp_batch_00299.log) is kept with the results.
 
 `met-annot-unifier` 0.1.5 ran both alignment commands of [CONTRIB.md](CONTRIB.md) on 2026-12-08. This version reads the SIRIUS tables with quote handling off, so all 15,286 structure rows enter the alignment. The horizontal table has 21,105 rows for the 17,538 features, and every feature with a SIRIUS structure carries it. The vertical table has 29,476 rows for 15,844 features. The unified tables write names that start with a double quote in CSV quoting, for example `"""Cusculine"` for `"Cusculine`, so they are read with quote handling on.
+
+## Statistics and standard quantification, 2026-12-08
+
+All steps ran from [biostat_toolbox](https://github.com/mapp-metabolomics-unit/biostat_toolbox) with R 4.6.1 and Python 3.12.8. The sealed studies record toolbox commit `d12ea39`. The final calibration fit, the compound trends page and the published dashboard come from commit `7318c44`.
+
+### Metadata enrichment
+
+`scripts/enrich_metadata.py --batch` of the toolbox scanned the 114 mzML files in `/media/nvme8tb/msdata/mapp_project_00088/mapp_batch_00299` with mzmlwatcher. It added `injection_order`, `acquisition_date`, `polarity` and the RAW and mzML checksums to the [treated metadata](metadata/treated/mapp_batch_00299_metadata.tsv) and left every earlier value unchanged. The acquisitions run from 2026-12-04 to 2026-12-06. The [watcher database and table](results/mzmlwatcher/) hold the scan record, including the server paths of the files.
+
+### Studies
+
+[dataset.yaml](recipes/dataset.yaml), [biology.yaml](recipes/biology.yaml) and [with-qc.yaml](recipes/with-qc.yaml) repeat the batch 293 recipes. Both studies keep 11,068 of the 17,538 features. The blank filter removes 862, and the QC filter removes 5,401 whose QC RSD exceeds 30 % or which appear in fewer than 80 % of QC injections.
+
+| Study | Run hash | Injections in the ordination | PC1 | PC2 |
+| --- | --- | --- | ---: | ---: |
+| Biological samples | `85f04d933850993147be449c5ff80d92945b6782f9852c7d515b65d045f0b045` | 28 samples | 15.4 % | 14.0 % |
+| With QC | `84afe0563bde12f96eecbbc5bcc84965b855f06c87b238244f1874630461cce7` | 28 samples and 12 QC | 25.3 % | 11.3 % |
+
+Each species has one to three samples, so the studies stop at PCA and PCoA without group comparisons. The 12 QC injections form one tight cluster at the far end of PC1 of the QC study, away from all samples.
+
+### Standards
+
+The FL and PA curves use the FL1 and PA1 mixtures of batch 293, as confirmed for this batch on 2026-12-08, so [standards.tsv](metadata/original/standards.tsv), the [Wikidata audit](metadata/treated/standards_wikidata_audit.tsv) and the [structure snapshot](metadata/treated/standards_wikidata_structures.json) are byte-identical copies of the batch 293 files. Each mixture was injected three times at eight nominal levels from 0.1 to 200. [levels.tsv](recipes/standards/levels.tsv) maps the 48 standard injections to their mixture and level from the filenames, because the proposal step does not parse the replicate number in names such as `FL_01_0-1`.
+
+The review searched `[M+H]+`, `[M+Na]+`, `[M+K]+` and `[M+NH4]+` at 5 ppm and ±0.3 min:
+
+```bash
+python3 scripts/standard_quantification.py review --work "$BATCH/recipes/standards" \
+  --mzml-dir /media/nvme8tb/msdata/mapp_project_00088/mapp_batch_00299 --polarity positive --ppm 5 --rt-window 0.3
+```
+
+The [assignment sheet](recipes/standards/assignments.tsv) was pre-filled from the suggested quantifier, ranked with a ±0.05 min coelution tolerance, and from the batch 293 assignments. Twelve compounds take the top-ranked feature, which has the batch 293 ion and a retention time within 0.023 min of it. Benzoic acid was left unassigned, and the evidence column of each compound records the reasons for the other choices.
+
+In the browser editor, benzoic acid was then assigned to feature 3397 and the other 16 pre-filled features were kept. Kaempferol and luteolin share a formula, and their features follow the batch 293 retention times, which rest on the batch 293 review and on no reference retention time or MS2 spectrum.
+
+### Calibration model
+
+The triplicates show a peak-area spread that grows with the level. An unweighted fit over all eight levels is therefore pulled by the 100 and 200 standards. Kaempferol standards then back-calculate to −4.8 at level 0.1 and −4.0 at level 1, and 26 of the 28 extracts fall below the fitted range.
+
+For each compound, the weighting (none, 1/x or 1/x²) and the level range of the [assignment sheet](recipes/standards/assignments.tsv) come from one rule. The rule takes the widest run of consecutive levels whose fit meets the calibration criteria of [ICH M10](https://database.ich.org/sites/default/files/M10_Guideline_Step4_2022_0524.pdf). Each back-calculated standard must lie within ±15 % of its level, or ±20 % at the lowest level of the range. At least 75 % of the standards and at least half of the replicates at each level must pass. Among passing fits of the same width, the rule keeps the smallest sum of absolute bias. The range is chosen from the same standards it is judged on, and nine compounds pass on fewer than the six levels M10 asks for.
+
+| Compound | Feature | Weighting | Levels | Standards passing | Extracts in / below / above range | Not detected |
+| --- | ---: | --- | --- | ---: | --- | ---: |
+| benzoic acid | 3397 | 1/x | 10–100 | 7/9 | 0 / 0 / 27 | 1 |
+| 4-hydroxybenzoic acid | 2438 | 1/x² | 20–200 | 7/9 | 14 / 14 / 0 | 0 |
+| gallic acid | 730 | 1/x² | 10–200 | 11/12 | 0 / 2 / 0 | 26 |
+| (E)-cinnamic acid | 7699 | 1/x² | 2–200 | 15/15 | 12 / 14 / 0 | 2 |
+| (E)-p-coumaric acid | 4106 | 1/x² | 0.1–20 | 18/18 | 25 / 3 / 0 | 0 |
+| trans-caffeic acid | 2874 | 1/x² | 20–200 | 7/9 | 2 / 25 / 0 | 1 |
+| (E)-chlorogenic acid | 2630 | 1/x² | 0.1–200 | 22/24 | 26 / 0 / 2 | 0 |
+| kaempferol | 8154 | 1/x² | 0.5–100 | 15/18 | 6 / 21 / 0 | 1 |
+| luteolin | 7125 | 1/x² | 1–200 | 18/18 | 10 / 18 / 0 | 0 |
+| apigenin | 7999 | 1/x² | 10–100 | 9/9 | 4 / 24 / 0 | 0 |
+| quercetin | 7126 | 1/x | 0.5–200 | 19/21 | 11 / 13 / 0 | 4 |
+| isorhamnetin | 8307 | 1/x² | 0.5–200 | 21/21 | 9 / 12 / 0 | 7 |
+| myricetin | 5832 | 1/x² | 1–20 | 12/12 | 1 / 5 / 0 | 22 |
+| rutin | 4408 | 1/x² | 0.5–200 | 21/21 | 17 / 9 / 2 | 0 |
+| naringenin | 8007 | 1/x² | 0.1–10 | 14/15 | 9 / 16 / 2 | 1 |
+| eriodictyol | 7028 | 1/x | 0.1–20 | 17/18 | 6 / 12 / 0 | 10 |
+| (+)-taxifolin | 4894 | 1/x² | 0.5–20 | 15/15 | 3 / 7 / 0 | 18 |
+
+The [calibration page](results/stats/dashboard/standards.html) shows the curves, residuals, back-calculated bias and the within-level precision of the standard injections for each compound. The [compound trends page](results/stats/compound-trends/index.html) shows the in-range estimates by species and other metadata. Estimates are nominal mixture levels on each compound's own scale, so they compare one compound across extracts and never two compounds with each other.
+
+To repeat the fit and the pages from the toolbox root, with `BATCH` set to this directory:
+
+```bash
+python3 scripts/standard_quantification.py fit --work "$BATCH/recipes/standards"
+python3 scripts/standard_quantification.py trends --work "$BATCH/recipes/standards"
+(cd biostats && rig run -r 4.6.1 -f ../scripts/publish_stats_dashboard.R -- --batch "$BATCH")
+```
