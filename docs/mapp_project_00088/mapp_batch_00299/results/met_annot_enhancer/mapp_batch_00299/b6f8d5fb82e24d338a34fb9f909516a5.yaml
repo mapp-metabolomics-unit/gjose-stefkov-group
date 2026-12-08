@@ -1,0 +1,52 @@
+filtering_params:
+  lib_to_keep: ISDB|MS1_match
+  minimal_chemo_score: 2
+  minimal_taxo_score: 6
+  minimal_total_score: 8
+metadata_params:
+  organism_header: organism_name
+options:
+  do_chembl_match: false
+  do_spectral_match: true
+  do_taxo_resolving: true
+  download_gnps_job: false
+  keep_lowest_taxon: false
+  output_plots: true
+paths:
+  adducts_neg_path: data_loc/230106_frozen_metadata/230106_frozen_metadata_adducts_neg.tsv.gz
+  adducts_pos_path: data_loc/230106_frozen_metadata/230106_frozen_metadata_adducts_pos.tsv.gz
+  db_file_path: /home/allardpm/git_repos/ENPKG/enpkg_full/03_enpkg_mn_isdb_isdb_taxo/db_spectra/isdb_pos_cleaned.pkl
+  gnps_job_id: b6f8d5fb82e24d338a34fb9f909516a5
+  input_folder: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00299/results/met_annot_enhancer
+  metadata_path: /home/allardpm/git_repos/ENPKG/enpkg_full/03_enpkg_mn_isdb_isdb_taxo/db_metadata/230106_frozen_metadata.csv.gz
+  output_folder: /home/allardpm/git_repos/mapp-metabolomics-unit/gjose-stefkov-group/docs/mapp_project_00088/mapp_batch_00299/results/met_annot_enhancer
+  project_name: mapp_batch_00299
+plotting_params:
+  drop_blanks: true
+  drop_pattern: ^bk$|^QC$|^media$|^nd$|^ND$|^NA$|^Blank$|^blank$|^BK$
+  multi_plot: true
+repond_params:
+  Top_N_Sample: 2
+  chemo_weight: 0.5
+  file_extension: .mzML
+  min_score_chemo_ms1: 1
+  min_score_taxo_ms1: 6
+  msfile_suffix: ' Peak area'
+  msms_weight: 4
+  organism_header: ATTRIBUTE_col_scientific_name
+  polarity: pos
+  ppm_tol: 2
+  sampletype_header: sample_type
+  sampletype_value_bk: blank
+  sampletype_value_qc: QC
+  sampletype_value_sample: sample
+  taxo_weight: 1
+  top_N_chemical_consistency: 15
+  top_to_output: 1
+  use_post_taxo: true
+  var_one_header: ATTRIBUTE_col_scientific_name
+spectral_match_params:
+  min_cos: 0.2
+  min_peaks: 6
+  msms_mz_tol: 0.01
+  parent_mz_tol: 0.01

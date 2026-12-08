@@ -5,7 +5,7 @@ email: pierre-marie.allard@unifr.ch
 gap_filling: true
 git_repo_path: /home/allardpm/git_repos/mapp-metabolomics-unit
 github_username: mapp-metabolomics-unit
-gnps_job_id: ''
+gnps_job_id: b6f8d5fb82e24d338a34fb9f909516a5
 ionization_mode: positive
 mapp_batch: mapp_batch_00299
 mapp_batch_description: Filip full pilot pos

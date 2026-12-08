@@ -65,3 +65,19 @@ On 2026-12-07 the 114 staged files matched the inventory checksums, and the tabl
 ### MZmine batch file
 
 The metadata table was copied to `/media/nvme8tb/msdata/mapp_project_00088/mapp_batch_00299/mapp_batch_00299_metadata.tsv`, the path the MZmine metadata import reads. The [batch file](results/mzmine/mapp_batch_00299.mzbatch) was generated from the [template](results/mzmine/mapp_batch_00299.mzbatch_template) with the `awk` command of [CONTRIB.md](CONTRIB.md). It lists the 114 staged files. Apart from the file list and the batch number, its 17 steps and their parameters equal those of the batch 293 file.
+
+### GNPS2 networking
+
+The feature-based molecular networking task is [`b6f8d5fb82e24d338a34fb9f909516a5`](https://gnps2.org/status?task=b6f8d5fb82e24d338a34fb9f909516a5), described as `FBMN_mapp_batch_00299` and submitted on 2026-12-07. Its inputs were the MZmine networking spectra, the quantification table and the MZmine metadata export of this batch. Its settings equal those of the batch 293 task `95055bd688574544a643be24b963ebd3`, among them `pm_tolerance` 0.05, `fragment_tolerance` 0.05, a minimum cosine of 0.6 and six minimum matched peaks for networking and library search.
+
+The 50 regular files under `nf_output` of the task archive are in `results/met_annot_enhancer/b6f8d5fb82e24d338a34fb9f909516a5/`. The returned `specs_ms.mgf` has the SHA-256 of the uploaded spectra, `791a50fada10a09cb5cfa2d53f3684038efedd2299a7a700ca39cf1cf69e69d6`. The network has 17,538 nodes with the identifiers of the MZmine features, in 1,957 components and 6,714 singletons. The library search returned 1,772 matches. `tall_raw_data.tsv` (159 MiB) exceeds the GitHub file limit and is ignored.
+
+The [annotation settings](results/met_annot_enhancer/default.yaml) repeat those of batch 293, with the ChEMBL lookup off.
+
+### Annotation runs, 2026-12-07
+
+`met_annot_enhancer` ran at revision `d795eb9` of its `fix/score-library-candidates` branch with the settings above. Spectral matching against the positive ISDB library gave 340,056 candidate matches for 7,965 features. After taxonomic and chemical reweighting, 9,805 of the 17,538 features carry an annotation. The flat table has 5,002 ISDB spectral matches and 8,370 MS1 mass matches. The [run log](results/met_annot_enhancer/met-annot-enhancer-b299.log) is kept with the results.
+
+SIRIUS 6.3.3 ran the positive-mode command of [CONTRIB.md](CONTRIB.md) from 20:24 to 00:10, without a core limit. It skipped 1,002 multiply charged features, and 25 features reached the per-compound time limit in the formula step. The summary tables, moved one directory up as CONTRIB.md describes, hold a molecular formula for 16,489 features, a structure candidate for 15,286 and compound class predictions for 15,286. `structure_identifications.tsv` is written without quoting and seven compound names in it start with a double quote, so it has to be read with quote handling off. `denovo_structure_identifications.tsv` and `spectral_matches.tsv` contain a header only, because the command runs neither de novo structure generation nor spectral library search. The 15 GB project file `mapp_batch_00299.sirius` is ignored by git. The [run log](results/sirius/sirius_run_mapp_batch_00299.log) is kept with the results.
+
+The unified annotation tables are not part of these results. `met-annot-unifier` 0.1.4 reads 11,158 of the 15,286 rows of `structure_identifications.tsv`, because it parses the double quotes at the start of those names as field quoting.
