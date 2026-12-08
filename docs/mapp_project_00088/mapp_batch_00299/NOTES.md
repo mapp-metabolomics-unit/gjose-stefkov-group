@@ -120,7 +120,7 @@ In the browser editor, benzoic acid was then assigned to feature 3397 and the ot
 
 The triplicates show a peak-area spread that grows with the level. An unweighted fit over all eight levels is therefore pulled by the 100 and 200 standards. Kaempferol standards then back-calculate to −4.8 at level 0.1 and −4.0 at level 1, and 26 of the 28 extracts fall below the fitted range.
 
-For each compound, the weighting (none, 1/x or 1/x²) and the level range of the [assignment sheet](recipes/standards/assignments.tsv) come from one rule. The rule takes the widest run of consecutive levels whose fit meets the calibration criteria of [ICH M10](https://database.ich.org/sites/default/files/M10_Guideline_Step4_2022_0524.pdf). Each back-calculated standard must lie within ±15 % of its level, or ±20 % at the lowest level of the range. At least 75 % of the standards and at least half of the replicates at each level must pass. Among passing fits of the same width, the rule keeps the smallest sum of absolute bias. The range is chosen from the same standards it is judged on, and nine compounds pass on fewer than the six levels M10 asks for.
+For each compound, the weighting (none, 1/x or 1/x²) and the level range of the [assignment sheet](recipes/standards/assignments.tsv) are those that the `suggest-ranges` command of the toolbox, from commit `23d0d95` on, proposes for the assigned features. The command takes the widest run of consecutive levels whose fit meets the calibration criteria of [ICH M10](https://database.ich.org/sites/default/files/M10_Guideline_Step4_2022_0524.pdf). Each back-calculated standard must lie within ±15 % of its level, or ±20 % at the lowest level of the range. At least 75 % of the standards and at least half of the replicates at each level must pass. Among passing fits of the same width, it keeps the smallest sum of absolute bias. The range is chosen from the same standards it is judged on, and nine compounds pass on fewer than the six levels M10 asks for.
 
 | Compound | Feature | Weighting | Levels | Standards passing | Extracts in / below / above range | Not detected |
 | --- | ---: | --- | --- | ---: | --- | ---: |
@@ -144,9 +144,10 @@ For each compound, the weighting (none, 1/x or 1/x²) and the level range of the
 
 The [calibration page](results/stats/dashboard/standards.html) shows the curves, residuals, back-calculated bias and the within-level precision of the standard injections for each compound. The [compound trends page](results/stats/compound-trends/index.html) shows the in-range estimates by species and other metadata. Estimates are nominal mixture levels on each compound's own scale, so they compare one compound across extracts and never two compounds with each other.
 
-To repeat the fit and the pages from the toolbox root, with `BATCH` set to this directory:
+To check the weightings and ranges, then repeat the fit and the pages, run from the toolbox root with `BATCH` set to this directory:
 
 ```bash
+python3 scripts/standard_quantification.py suggest-ranges --work "$BATCH/recipes/standards"
 python3 scripts/standard_quantification.py fit --work "$BATCH/recipes/standards"
 python3 scripts/standard_quantification.py trends --work "$BATCH/recipes/standards"
 (cd biostats && rig run -r 4.6.1 -f ../scripts/publish_stats_dashboard.R -- --batch "$BATCH")
