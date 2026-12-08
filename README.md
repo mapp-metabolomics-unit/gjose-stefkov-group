@@ -8,6 +8,7 @@ MAPP metabolomics project repository
 ## Current batch
 
 - **[mapp_batch_00299](docs/mapp_project_00088/mapp_batch_00299/)**: Filip full pilot pos
+- [Compound trends on GitHub Pages](https://mapp-metabolomics-unit.github.io/gjose-stefkov-group/mapp_project_00088/mapp_batch_00299/results/stats/compound-trends/) · Relative levels and raw peak areas by sample, plant part and taxon. [Local dashboard files](docs/mapp_project_00088/mapp_batch_00299/results/stats/compound-trends/)
 
 ## Previous batches
 
