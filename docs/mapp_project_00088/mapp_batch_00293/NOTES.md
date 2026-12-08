@@ -39,3 +39,7 @@ To repeat the live lookup from the repository root, run the [audit script](../..
 python scripts/audit_wikidata_standards.py \
   docs/mapp_project_00088/mapp_batch_00293/metadata/original/standards.tsv
 ```
+
+## Unified annotation tables, 2026-12-08
+
+`met-annot-unifier` 0.1.5 ran both alignment commands of [CONTRIB.md](CONTRIB.md). This version reads the SIRIUS tables with quote handling off, so all 14,158 rows of `structure_identifications.tsv` enter the alignment, including the three whose compound name starts with a double quote. The horizontal table has 20,212 rows for the 15,947 features, and every feature with a SIRIUS structure carries it. The vertical table has 28,084 rows for 14,529 features. Rows without a structure from any tool have an agreement count of 0 in `sources_number_IK2D`. The unified tables write names that start with a double quote in CSV quoting, so they are read with quote handling on.
